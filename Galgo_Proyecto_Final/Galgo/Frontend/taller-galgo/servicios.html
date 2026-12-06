@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Servicios Galgo</title>
+    <link rel="icon" href="imagen/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!-- ENCABEZADO: logo, nombre y menú. -->
+    <header class="cabecera">
+        <div class="contenedor">
+            <!-- Logo y nombre del taller (si falta el logo se ve un círculo ámbar). -->
+            <a class="logo" href="inicio.html"><img class="logo-img" src="imagen/logo.png" alt="" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="logo-marca" aria-hidden="true"></span>Servicios Galgo</a>
+            <!-- Menú de navegación (la página actual se marca en ámbar). -->
+            <!-- menu.js agrega aquí "Iniciar sesión", "Mis citas"/"Panel" o "Salir". -->
+            <nav class="menu" aria-label="Principal">
+                <a href="inicio.html">Inicio</a>
+                <a href="servicios.html" aria-current="page">Servicios</a>
+                <a href="trabajos.html">Trabajos realizados</a>
+                <a href="cita.html">Solicitar Cita</a>
+                <a href="contacto.html">Contactos</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL: cambia en cada página. -->
+    <main>
+        <!-- Franja de título de la página. -->
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <h1>Servicio de taller</h1>
+                <p>Estos son los servicios que puedes solicitar al pedir su cita</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <!-- BLOQUE de una categoría (Revisión, Reparación, Servicios adicionales): imagen, descripción, lista y botón. -->
+                <div class="bloque-servicio">
+                    <h2>Revisión</h2>
+                    <p>Para saber qué le pasa a tu vehículo antes de repararlo.</p>
+                    <div class="foto foto-banner"><img src="imagen/diagnostico-equipos.jpg" alt="Maletín con equipo y adaptadores de diagnóstico computarizado" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: equipos de diagnóstico</span></div>
+                    <!-- Lista de servicios de la categoría (los cuadritos ámbar los pone el CSS). -->
+                    <ul class="lista-servicios">
+                        <li>Diagnóstico computarizado</li>
+                        <li>Inspección de la computadora(ECU)</li>
+                        <li>Revisión de motor de arranque</li>
+                        <li>Revisión de bomba de combustible</li>
+                        <li>Revisión del sistema de inyección</li>
+                    </ul>
+                    <!-- Botón que abre cita.html con el tipo de cita ya elegido (?tipo=...). -->
+                    <p class="acciones"><a class="boton boton-oscuro" href="cita.html?tipo=revision">Pedir cita de
+                            revisión</a></p>
+                </div>
+
+                <div class="bloque-servicio">
+                    <h2>Reparación</h2>
+                    <p>Arreglos y cambios de piezas para dejar tu vehículo funcionando bien.</p>
+                    <div class="foto foto-banner"><img src="imagen/reparacion-motor.jpg" alt="Motor de un vehículo reparado en el taller" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: reparación de motor</span></div>
+                    <ul class="lista-servicios">
+                        <li>Reparación de motor</li>
+                        <li>Reparación de transmisión</li>
+                        <li>Cambio de correa de tiempo</li>
+                        <li>Cambio de disco y pastillas de frenos</li>
+                        <li>Cambio de balineras</li>
+                        <li>Cambio de platos</li>
+                        <li>Cambio de sensores</li>
+                        <li>Servicio eléctrico y electrónico</li>
+                    </ul>
+                    <p class="acciones"><a class="boton boton-oscuro" href="cita.html?tipo=reparacion">Pedir cita de reparación</a></p>
+                </div>
+
+                <div class="bloque-servicio">
+                    <h2>Servicios adicionales</h2>
+                    <p>Mantenimiento para que tu vehículo se encuentre en buen estado</p>
+                    <div class="foto foto-banner"><img src="imagen/mantenimiento-preventivo.jpg" alt="Honda azul con el capó abierto para mantenimiento preventivo" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: mantenimiento preventivo</span></div>
+                    <ul class="lista-servicios">
+                        <li>Mantenimiento preventivo</li>
+                        <li>Cambio de aceite de motor</li>
+                        <li>Cambio de aceite de transmisión</li>
+                        <li>Cambio de líquido de frenos</li>
+                        <li>Cambio de filtro de motor</li>
+                        <li>Cambio de filtro de aceite</li>
+                        <li>Cambio de filtro de aire acondicionado</li>
+                        <li>Alineación y balanceo</li>
+                        <li>Limpieza de inyectores</li>
+                    </ul>
+                    <p class="acciones"><a class="boton boton-oscuro" href="cita.html?tipo=adicionales">Pedir cita de servicios</a></p>
+                </div>
+                </div>
+        </section>
+    </main>
+
+        <!-- PIE DE PÁGINA con el lema del taller. -->
+        <footer class="pie">
+            <div class="contenedor">
+                <p>Servicios Galgo: revisión, reparación y servicios de mantenimiento para tu vehículo</p>
+                <!--<p><a href="panel.html">Panel del encargado</a></p>-->
+            </div>
+        </footer>
+    <!-- Lógica de la página (paginaEstatica.js). -->
+    <script type="module" src="js/paginaEstatica.js"></script>
+</body>
+
+</html>

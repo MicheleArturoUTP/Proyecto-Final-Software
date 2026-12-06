@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajos realizados | Servicios Galgo</title>
+    <link rel="icon" href="imagen/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!-- ENCABEZADO: logo, nombre y menú. -->
+    <header class="cabecera">
+        <div class="contenedor">
+            <!-- Logo y nombre del taller (si falta el logo se ve un círculo ámbar). -->
+            <a class="logo" href="inicio.html"><img class="logo-img" src="imagen/logo.png" alt="" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="logo-marca" aria-hidden="true"></span>Servicios Galgo</a>
+            <!-- Menú de navegación (la página actual se marca en ámbar). -->
+            <!-- menu.js agrega aquí "Iniciar sesión", "Mis citas"/"Panel" o "Salir". -->
+            <nav class="menu" aria-label="Principal">
+                <a href="inicio.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="trabajos.html" aria-current="page">Trabajos realizados</a>
+                <a href="cita.html">Solicitar Cita</a>
+                <a href="contacto.html">Contactos</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL: cambia en cada página. -->
+    <main>
+        <!-- Franja de título de la página. -->
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <h1>Trabajos realizados</h1>
+                <p>Una muestra de lo que hacemos en el taller.</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <!-- Fotos de la carpeta imagen/ (si falta una, se ve un recuadro gris). -->
+                <!-- REJILLA de 3 columnas (en celular se apila en una sola). -->
+                <div class="rejilla tres">
+                    <!-- TARJETA de un trabajo: foto, etiqueta de categoría, título y descripción. -->
+                    <article class="tarjeta tarjeta-trabajo">
+                        <div class="foto"><img src="imagen/reparacion-motor.jpg" alt="Motor de un vehículo reparado en el taller" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: reparación completa del motor</span></div>
+                        <div class="cuerpo"><span class="etiqueta">Reparación</span>
+                            <h3>Reparación completa del motor</h3>
+                            <p>Reparación completa del motor del vehículo.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta tarjeta-trabajo">
+                        <div class="foto"><img src="imagen/reparacion-frenos.jpg" alt="Camioneta azul con la rueda desmontada para reparar los frenos" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: reparación de frenos y ABS</span></div>
+                        <div class="cuerpo"><span class="etiqueta">Reparación</span>
+                            <h3>Reparación de frenos y sistema ABS</h3>
+                            <p>Inspección y reparación de los frenos y del sistema ABS.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta tarjeta-trabajo">
+                        <div class="foto"><img src="imagen/cambio-sensor-direccion.jpg" alt="Volante con el sensor de dirección desmontado" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: cambio de sensor de dirección</span></div>
+                        <div class="cuerpo"><span class="etiqueta">Reparación</span>
+                            <h3>Cambio de sensor de dirección</h3>
+                            <p>Cambio del sensor de dirección y reparación del sistema eléctrico del vehículo.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta tarjeta-trabajo">
+                        <div class="foto"><img src="imagen/reparacion-audi.jpg" alt="Motor de un Audi rojo con el capó abierto durante una reparación" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: reparación de un Audi</span></div>
+                        <div class="cuerpo"><span class="etiqueta">Reparación</span>
+                            <h3>Reparación de alta calidad</h3>
+                            <p>Trabajo de reparación en el motor de un Audi.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta tarjeta-trabajo">
+                        <div class="foto"><img src="imagen/diagnostico-computarizado.jpg" alt="Escáner de diagnóstico conectado a un vehículo Honda" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: diagnóstico computarizado</span></div>
+                        <div class="cuerpo"><span class="etiqueta">Revisión</span>
+                            <h3>Diagnóstico computarizado</h3>
+                            <p>Diagnóstico con escáner y reparación de fallos en el sistema del vehículo.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta tarjeta-trabajo">
+                        <div class="foto"><img src="imagen/diagnostico-equipos.jpg" alt="Maletín con equipo y adaptadores de diagnóstico computarizado" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: equipos de diagnóstico</span></div>
+                        <div class="cuerpo"><span class="etiqueta">Revisión</span>
+                            <h3>Equipos de diagnóstico</h3>
+                            <p>Diagnóstico computarizado para varias marcas de carro.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta tarjeta-trabajo">
+                        <div class="foto"><img src="imagen/mantenimiento-preventivo.jpg" alt="Honda azul con el capó abierto para mantenimiento preventivo" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: mantenimiento preventivo</span></div>
+                        <div class="cuerpo"><span class="etiqueta">Servicios adicionales</span>
+                            <h3>Mantenimiento preventivo</h3>
+                            <p>Mantenimiento regular para que tu vehículo se mantenga en buen estado.</p>
+                        </div>
+                    </article>
+                </div>
+                <p class="acciones"><a class="boton" href="cita.html">Solicitar cita</a></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA con el lema del taller. -->
+    <footer class="pie">
+        <div class="contenedor">
+            <p>Servicios Galgo: revisión, reparación y servicios de mantenimiento para tu vehículo</p>
+            <!--<p><a href="panel.html">Panel del encargado</a></p>-->
+        </div>
+    </footer>
+    <!-- Lógica de la página (paginaEstatica.js). -->
+    <script type="module" src="js/paginaEstatica.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel del taller | Servicios Galgo</title>
+    <link rel="icon" href="imagen/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!-- ENCABEZADO: logo, nombre y menú. -->
+    <header class="cabecera">
+        <div class="contenedor">
+            <!-- Logo y nombre del taller (si falta el logo se ve un círculo ámbar). -->
+            <a class="logo" href="inicio.html"><img class="logo-img" src="imagen/logo.png" alt="" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="logo-marca" aria-hidden="true"></span>Servicios Galgo</a>
+            <!-- Menú de navegación (la página actual se marca en ámbar). -->
+            <!-- menu.js agrega aquí "Iniciar sesión", "Mis citas"/"Panel" o "Salir". -->
+            <nav class="menu" aria-label="Principal">
+                <a href="inicio.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="trabajos.html">Trabajos realizados</a>
+                <a href="cita.html">Solicitar Cita</a>
+                <a href="contacto.html">Contactos</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL: cambia en cada página. -->
+    <main>
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <h1>Panel del taller</h1>
+                <p id="panel-rol">Aprueba citas, actualiza el estado de los trabajos, factura y genera reportes.</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                                <!-- PESTAÑAS del panel (panel.js muestra la elegida). -->
+                <div class="tabs" role="tablist">
+                    <button role="tab" data-panel="p-citas" aria-selected="true">Citas</button>
+                    <button role="tab" data-panel="p-clientes" aria-selected="false">Clientes</button>
+                    <button role="tab" data-panel="p-facturas" aria-selected="false">Facturas</button>
+                    <button role="tab" data-panel="p-reportes" aria-selected="false">Reportes</button>
+                    <button role="tab" data-panel="p-usuarios" aria-selected="false">Usuarios</button>
+                </div>
+
+                <!-- PESTAÑA CITAS: contadores, filtro y tabla de citas. -->
+                <div id="p-citas" role="tabpanel">
+                    <div id="mensaje-citas" role="alert" hidden></div>
+                    <!-- panel.js escribe aquí cuántas citas hay en cada estado. -->
+                    <div id="contadores" class="contadores" aria-live="polite"></div>
+                    <div class="barra-panel">
+                        <div class="campo">
+                            <label for="filtro-estado">Mostrar</label>
+                            <select id="filtro-estado"></select>
+                        </div>
+                    </div>
+                    <div class="tabla-envoltura">
+                        <table>
+                            <thead>
+                                <tr><th>Código</th><th>Cliente</th><th>Vehículo</th><th>Solicitud y abonos</th><th>Fecha y hora</th><th>Estado y nota</th><th>Acción</th></tr>
+                            </thead>
+                            <!-- Filas generadas por panel.js. -->
+                            <tbody id="tabla-citas"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- PESTAÑA CLIENTES: ver, editar y eliminar clientes. -->
+                <div id="p-clientes" role="tabpanel" hidden>
+                    <div id="mensaje-clientes" role="alert" hidden></div>
+                    <div class="tabla-envoltura">
+                        <table>
+                            <thead><tr><th>Cliente</th><th>Correo</th><th>Teléfono</th><th>Citas</th><th>Acción</th></tr></thead>
+                            <tbody id="tabla-clientes"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- PESTAÑA FACTURAS: ver, enviar por correo y revisar quién pidió su factura. -->
+                <div id="p-facturas" role="tabpanel" hidden>
+                    <div id="mensaje-facturas" role="alert" hidden></div>
+                    <p class="ayuda">Para crear una factura usa el botón «Facturar» en la pestaña Citas.</p>
+                    <div class="tabla-envoltura">
+                        <table>
+                            <thead><tr><th>Factura</th><th>Cliente</th><th>Fecha</th><th>Total</th><th>Correo</th><th>Acción</th></tr></thead>
+                            <tbody id="tabla-facturas"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- PESTAÑA REPORTES: resumen y descarga del reporte en CSV. -->
+                <div id="p-reportes" role="tabpanel" hidden>
+                    <div id="mensaje-reportes" role="alert" hidden></div>
+                    <div class="rejilla dos">
+                        <div class="tarjeta">
+                            <h3>Reporte diario</h3>
+                            <div class="campo"><label for="rep-dia">Día</label><input id="rep-dia" type="date"></div>
+                            <p id="res-dia" class="ayuda" aria-live="polite"></p>
+                            <button class="boton boton-oscuro" id="csv-dia" type="button">Descargar CSV diario</button>
+                        </div>
+                        <div class="tarjeta">
+                            <h3>Reporte mensual</h3>
+                            <div class="campo"><label for="rep-mes">Mes</label><input id="rep-mes" type="month"></div>
+                            <p id="res-mes" class="ayuda" aria-live="polite"></p>
+                            <button class="boton boton-oscuro" id="csv-mes" type="button">Descargar CSV mensual</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PESTAÑA USUARIOS (solo el maestro): crear personal y asignarle su rol. -->
+                <div id="p-usuarios" role="tabpanel" hidden>
+                    <div id="mensaje-usuarios" role="alert" hidden></div>
+                    <p class="ayuda">Aquí el maestro crea los usuarios del taller y les asigna un rol; cada rol define qué actividades puede hacer.</p>
+                    <p><button type="button" class="boton boton-peque" id="usu-nuevo">+ Nuevo usuario</button></p>
+                    <div class="tabla-envoltura">
+                        <table>
+                            <thead><tr><th>Usuario</th><th>Correo</th><th>Teléfono</th><th>Rol</th><th>Acción</th></tr></thead>
+                            <tbody id="tabla-usuarios"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- VENTANA EMERGENTE para pedir un abono al cliente. -->
+    <dialog id="dlg-abono" aria-labelledby="abo-titulo">
+        <form id="form-abono" method="dialog">
+            <h2 id="abo-titulo">Solicitar abono</h2>
+            <p class="ayuda">Úsalo cuando el cliente decide que el taller compre la refacción o insumo. Cuando el cliente pague, caja registra el abono y se descuenta en la factura.</p>
+            <div id="mensaje-abono" role="alert" hidden></div>
+            <div class="campos dos">
+                <div class="campo"><label for="abo-articulo">Refacción o insumo</label><input id="abo-articulo" maxlength="170" required></div>
+                <div class="campo"><label for="abo-cantidad">Cantidad</label><input id="abo-cantidad" type="number" min="1" max="1000" step="1" value="1" required></div>
+                <div class="campo"><label for="abo-precio">Precio por unidad (B/.)</label><input id="abo-precio" type="number" min="0.01" max="99999.99" step="0.01" required></div>
+                <div class="campo"><label for="abo-monto">Abono que se le pide (B/.)</label><input id="abo-monto" type="number" min="0.01" max="99999.99" step="0.01" required></div>
+            </div>
+            <p class="totales" id="abo-resumen"></p>
+            <div class="acciones">
+                <button class="boton" type="submit">Solicitar abono</button>
+                <button class="boton boton-oscuro" type="button" id="abo-cancelar">Cancelar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- VENTANA EMERGENTE para crear o editar a un usuario del personal y asignarle su rol. -->
+    <dialog id="dlg-usuario" aria-labelledby="usu-titulo">
+        <form id="form-usuario" method="dialog">
+            <h2 id="usu-titulo">Nuevo usuario</h2>
+            <div id="mensaje-usuario" role="alert" hidden></div>
+            <div class="campos dos">
+                <div class="campo"><label for="usu-nombre">Nombre</label><input id="usu-nombre" maxlength="60" required></div>
+                <div class="campo"><label for="usu-apellido">Apellido</label><input id="usu-apellido" maxlength="60" required></div>
+                <div class="campo"><label for="usu-correo">Correo</label><input id="usu-correo" type="email" maxlength="150" required></div>
+                <div class="campo"><label for="usu-telefono">Teléfono</label><input id="usu-telefono" type="tel" maxlength="20" required></div>
+                <div class="campo"><label for="usu-rol">Rol</label><select id="usu-rol"></select></div>
+                <div class="campo"><label for="usu-clave" id="usu-clave-etiqueta">Contraseña</label><input id="usu-clave" type="password" minlength="8" maxlength="100" autocomplete="new-password"></div>
+            </div>
+            <p class="ayuda" id="usu-actividades" aria-live="polite"></p>
+            <div class="acciones">
+                <button class="boton" type="submit">Guardar</button>
+                <button class="boton boton-oscuro" type="button" id="usu-cancelar">Cancelar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- VENTANA EMERGENTE para crear una factura. -->
+    <dialog id="dlg-factura" aria-labelledby="fact-titulo">
+        <form id="form-factura" method="dialog">
+            <h2 id="fact-titulo">Nueva factura</h2>
+            <div id="mensaje-factura" role="alert" hidden></div>
+            <div id="fact-items"></div>
+            <p><button type="button" class="boton boton-peque boton-oscuro" id="fact-agregar">+ Agregar línea</button></p>
+            <label class="opcion"><input type="checkbox" id="fact-itbms" checked><span>Aplicar ITBMS (7%)</span></label>
+            <p class="totales" id="fact-totales"></p>
+            <div class="acciones">
+                <button class="boton" type="submit">Guardar factura</button>
+                <button class="boton boton-oscuro" type="button" id="fact-cancelar">Cancelar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- VENTANA EMERGENTE para editar los datos de un cliente. -->
+    <dialog id="dlg-cliente" aria-labelledby="cli-titulo">
+        <form id="form-cliente" method="dialog">
+            <h2 id="cli-titulo">Editar cliente</h2>
+            <div id="mensaje-cliente" role="alert" hidden></div>
+            <div class="campos dos">
+                <div class="campo"><label for="cli-nombre">Nombre</label><input id="cli-nombre" maxlength="60" required></div>
+                <div class="campo"><label for="cli-apellido">Apellido</label><input id="cli-apellido" maxlength="60" required></div>
+                <div class="campo"><label for="cli-correo">Correo</label><input id="cli-correo" maxlength="150" type="email" required></div>
+                <div class="campo"><label for="cli-telefono">Teléfono</label><input id="cli-telefono" maxlength="20" type="tel" required></div>
+            </div>
+            <div class="acciones">
+                <button class="boton" type="submit">Guardar cambios</button>
+                <button class="boton boton-oscuro" type="button" id="cli-cancelar">Cancelar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- PIE DE PÁGINA con el lema del taller. -->
+    <footer class="pie">
+        <div class="contenedor">
+            <p>Servicios Galgo: revisión, reparación y servicios de mantenimiento para tu vehículo</p>
+        </div>
+    </footer>
+    <!-- Lógica de la página (panel.js). -->
+    <script type="module" src="js/panel.js"></script>
+</body>
+
+</html>

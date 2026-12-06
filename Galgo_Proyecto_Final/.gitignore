@@ -1,0 +1,13 @@
+# Compilación y editor
+bin/
+obj/
+.vs/
+*.user
+
+# Respaldos de la base de datos y credenciales: nunca se suben ni se comparten
+*.bak
+*.mdf
+*.ldf
+Usuarios para entrar a las paginas.txt
+appsettings.Production.json
+secrets.json

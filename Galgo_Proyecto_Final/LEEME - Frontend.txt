@@ -1,0 +1,31 @@
+SERVICIOS GALGO - SITIO WEB (HTML, CSS y JavaScript)
+
+Todos los datos se guardan en SQL Server a través de la API. El navegador solo guarda la sesión (token).
+
+COMO EJECUTARLO
+1. Tenga la API en ejecución (https://localhost:7002) y la base GalgoDb creada.
+2. Abra la carpeta taller-galgo en Visual Studio Code y use la extensión "Live Server" (puerto 5500).
+   No abra los .html con doble clic: el sitio necesita un servidor.
+3. Si la API usa otra dirección, cámbiela en js/config.js.
+
+CUENTA DE PRUEBA
+   Administrador: admin@galgo.com / Admin123
+   El administrador crea al personal (recepción, mecánico, caja) en la pestaña Usuarios del panel.
+   Los clientes se registran desde registro.html.
+
+ARCHIVOS DE js/
+   config.js          Dirección de la API.
+   apiGalgo.js        Todas las llamadas a la API.
+   sesion.js          Guarda y revisa la sesión del usuario.
+   menu.js            Arma el menú según quién entró.
+   dom.js, formato.js Ayudas para crear elementos y dar formato a fechas y dinero.
+   validaciones.js    Validaciones de los formularios.
+   catalogo.js        Estados, servicios, precios y permisos.
+   acceso.js          Inicio de sesión y registro.
+   cita.js            Formulario para pedir una cita.
+   misCitas.js        Citas del cliente.
+   factura.js         Muestra una factura.
+   panel.js           Panel del taller; carga las pestañas según el rol:
+                      pestanaCitas, pestanaClientes, pestanaFacturas, pestanaReportes, pestanaUsuarios.
+   dialogo*.js        Ventanas para abonos, clientes, facturas y usuarios.
+   paginaEstatica.js  Inicio, servicios, trabajos y contacto (solo el menú).

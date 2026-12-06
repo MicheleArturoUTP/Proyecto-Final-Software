@@ -1,0 +1,13 @@
+Carpeta imagen/ -- archivos que usa el sitio (nombre exacto, en minúsculas):
+
+logo.png                      -> logo del encabezado de todas las páginas y ícono de la pestaña
+mantenimiento-preventivo.jpg  -> servicios.html (Servicios adicionales), trabajos.html, login y registro
+reparacion-motor.jpg          -> servicios.html (Reparación), trabajos.html e inicio.html
+reparacion-frenos.jpg         -> trabajos.html e inicio.html
+cambio-sensor-direccion.jpg   -> trabajos.html
+reparacion-audi.jpg           -> trabajos.html
+diagnostico-computarizado.jpg -> trabajos.html e inicio.html
+diagnostico-equipos.jpg       -> servicios.html (Revisión) y trabajos.html
+
+Si tus archivos tienen otra extensión (por ejemplo .jpeg o .png), cambia la extensión en el código.
+Si una imagen no existe, el sitio muestra el recuadro gris de siempre; no se rompe nada.

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solicitar cita | Servicios Galgo</title>
+  <link rel="icon" href="imagen/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <!-- ENCABEZADO: logo, nombre y menú. -->
+  <header class="cabecera">
+    <div class="contenedor">
+      <!-- Logo y nombre del taller (si falta el logo se ve un círculo ámbar). -->
+      <a class="logo" href="inicio.html"><img class="logo-img" src="imagen/logo.png" alt="" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="logo-marca" aria-hidden="true"></span>Servicios Galgo</a>
+      <!-- Menú de navegación (la página actual se marca en ámbar). -->
+      <!-- menu.js agrega aquí "Iniciar sesión", "Mis citas"/"Panel" o "Salir". -->
+      <nav class="menu" aria-label="Principal">
+        <a href="inicio.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="trabajos.html">Trabajos realizados</a>
+        <a href="cita.html" aria-current="page">Solicitar cita</a>
+        <a href="contacto.html">Contactos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL: cambia en cada página. -->
+  <main>
+    <section class="cabecera-pagina">
+      <div class="contenedor">
+        <h1>Solicitar cita</h1>
+        <p>Llena el formulario y el encargado del taller revisará y aprobará tu solicitud.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <!-- Zona donde cita.js muestra el formulario, un aviso (si no hay sesión) o la confirmación de la cita. -->
+      <div class="contenedor" id="zona-formulario">
+        <!-- Formulario oculto (hidden) hasta que cita.js confirme que el cliente tiene sesión iniciada. -->
+        <form id="form-cita" class="formulario" novalidate hidden>
+          <!-- Caja de errores: cita.js la llena con los datos que falten o estén mal. -->
+          <div id="mensaje" role="alert" hidden></div>
+
+          <!-- PASO 1: datos del cliente (se rellenan solos con los de su cuenta; el correo es de solo lectura). -->
+          <fieldset>
+            <legend>1. Tus datos</legend>
+            <div class="campos dos">
+              <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" maxlength="60" required autocomplete="given-name"></div>
+              <div class="campo"><label for="apellido">Apellido</label><input id="apellido" name="apellido" maxlength="60" required autocomplete="family-name"></div>
+              <div class="campo"><label for="correo">Correo</label><input id="correo" name="correo" type="email" readonly>
+                <p class="ayuda">Es el correo de tu cuenta y no se puede cambiar aquí.</p></div>
+              <div class="campo"><label for="telefono">Número de teléfono</label><input id="telefono" name="telefono" type="tel" maxlength="20" required autocomplete="tel">
+                <p class="ayuda">Solo números, espacios y guiones.</p></div>
+            </div>
+          </fieldset>
+
+          <!-- PASO 2: datos del vehículo (marca, placa y color). -->
+          <fieldset>
+            <legend>2. Tu vehículo</legend>
+            <div class="campos dos">
+              <!-- Marca y color se eligen de una lista; con "Otra" se escribe a mano. -->
+              <div class="campo"><label for="marca">Marca</label><select id="marca" name="marca" required>
+                  <option value="">Elige la marca</option>
+                  <option>Toyota</option>
+                  <option>Hyundai</option>
+                  <option>Kia</option>
+                  <option>Nissan</option>
+                  <option>Mitsubishi</option>
+                  <option value="otra">Otra marca</option></select>
+                <input id="marca-otra" maxlength="40" aria-label="Escribe la marca" placeholder="Escribe la marca" hidden></div>
+              <div class="campo"><label for="placa">Número de placa</label><input id="placa" name="placa" required maxlength="12"></div>
+              <div class="campo"><label for="color">Color</label><select id="color" name="color" required>
+                  <option value="">Elige el color</option>
+                  <option>Blanco</option>
+                  <option>Negro</option>
+                  <option>Gris</option>
+                  <option>Plateado</option>
+                  <option>Rojo</option>
+                  <option value="otro">Otro color</option></select>
+                <input id="color-otro" maxlength="30" aria-label="Escribe el color" placeholder="Escribe el color" hidden></div>
+            </div>
+          </fieldset>
+
+          <!-- PASO 3: tipo de cita y servicios. -->
+          <fieldset>
+            <legend>3. Tipo de cita y servicios</legend>
+            <div class="opciones">
+              <label class="opcion"><input type="radio" name="tipo" value="revision"><span><strong>Revisión</strong><br>Quiero que revisen mi vehículo.</span></label>
+              <label class="opcion"><input type="radio" name="tipo" value="reparacion"><span><strong>Reparación</strong><br>Necesito arreglar o cambiar algo.</span></label>
+              <label class="opcion"><input type="radio" name="tipo" value="adicionales"><span><strong>Servicios adicionales</strong><br>Mantenimiento, cambios de aceite y filtros, alineación.</span></label>
+            </div>
+            <p class="ayuda" style="margin-top:1rem">Marca los servicios que necesitas (opcional):</p>
+            <!-- Aquí cita.js dibuja las casillas de servicios según el tipo de cita elegido. -->
+            <div class="opciones" id="grupo-servicios"><p class="ayuda">Elige primero el tipo de cita.</p></div>
+          </fieldset>
+
+          <!-- PASO 4: fecha y hora. -->
+          <fieldset>
+            <legend>4. Fecha y hora</legend>
+            <div class="campos dos">
+              <div class="campo"><label for="fecha">Fecha</label><input id="fecha" name="fecha" type="date" required>
+                <p class="ayuda">El taller no atiende los domingos.</p></div>
+              <!-- La lista de horas se llena desde cita.js con las horas libres de la fecha elegida. -->
+              <div class="campo"><label for="hora">Hora</label><select id="hora" name="hora" required>
+                  <option value="">Elige una fecha primero</option></select></div>
+            </div>
+          </fieldset>
+
+          <!-- PASO 5: descripción del problema (obligatoria). -->
+          <fieldset>
+            <legend>5. Cuéntanos qué pasa</legend>
+            <div class="campo"><label for="notas">Descripción de lo que puede ocurrirle al vehículo</label>
+              <textarea id="notas" name="notas" maxlength="500" required></textarea>
+              <p class="ayuda">Por ejemplo: ruidos, luces en el tablero, fallas al arrancar.</p></div>
+          </fieldset>
+
+          <button class="boton" type="submit">Enviar solicitud de cita</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA con el lema del taller. -->
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Servicios Galgo: revisión, reparación y servicios de mantenimiento para tu vehículo</p>
+    </div>
+  </footer>
+    <!-- Lógica de la página (cita.js). -->
+    <script type="module" src="js/cita.js"></script>
+</body>
+
+</html>

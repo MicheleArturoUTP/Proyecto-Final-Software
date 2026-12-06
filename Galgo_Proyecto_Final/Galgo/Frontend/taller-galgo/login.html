@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | Servicios Galgo</title>
+    <link rel="icon" href="imagen/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!-- ENCABEZADO: logo, nombre y menú. -->
+    <header class="cabecera">
+        <div class="contenedor">
+            <!-- Logo y nombre del taller (si falta el logo se ve un círculo ámbar). -->
+            <a class="logo" href="inicio.html"><img class="logo-img" src="imagen/logo.png" alt="" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="logo-marca" aria-hidden="true"></span>Servicios Galgo</a>
+            <!-- Menú de navegación (la página actual se marca en ámbar). -->
+            <!-- menu.js agrega aquí "Iniciar sesión", "Mis citas"/"Panel" o "Salir". -->
+            <nav class="menu" aria-label="Principal">
+                <a href="inicio.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="trabajos.html">Trabajos realizados</a>
+                <a href="cita.html">Solicitar Cita</a>
+                <a href="contacto.html">Contactos</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL: cambia en cada página. -->
+    <main>
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <h1>Iniciar sesión</h1>
+                <p>Clientes y personal del taller entran desde aquí.</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <!-- Dos columnas: imagen y formulario. -->
+                <div class="acceso">
+                    <!-- Contenedor de la imagen; el texto de abajo solo se ve cuando la imagen no carga. -->
+                    <div class="acceso-imagen">
+                        <img src="imagen/mantenimiento-preventivo.jpg" alt="Taller Servicios Galgo" onerror="this.remove()">
+                        <div class="acceso-texto"><strong>Servicios Galgo</strong><br>Revisión, reparación y mantenimiento para tu vehículo</div>
+                    </div>
+                    <!-- Formulario de inicio de sesión (lo valida acceso.js). -->
+                    <form id="form-login" class="formulario formulario-corto" novalidate>
+                    <!-- Caja de errores del formulario. -->
+                    <div id="mensaje" role="alert" hidden></div>
+                    <div class="campo"><label for="correo">Correo</label><input id="correo" type="email" autocomplete="username" required></div>
+                    <div class="campo" style="margin-top:1rem"><label for="clave">Contraseña</label><input id="clave" type="password" autocomplete="current-password" required></div>
+                    <p class="acciones"><button class="boton" type="submit">Entrar</button></p>
+                    <p class="ayuda">¿Eres cliente nuevo? <a href="registro.html">Crea tu cuenta</a>.</p>
+                </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA con el lema del taller. -->
+    <footer class="pie">
+        <div class="contenedor">
+            <p>Servicios Galgo: revisión, reparación y servicios de mantenimiento para tu vehículo</p>
+        </div>
+    </footer>
+    <!-- Lógica de la página (acceso.js). -->
+    <script type="module" src="js/acceso.js"></script>
+</body>
+
+</html>

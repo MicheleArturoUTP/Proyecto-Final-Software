@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear cuenta | Servicios Galgo</title>
+    <link rel="icon" href="imagen/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!-- ENCABEZADO: logo, nombre y menú. -->
+    <header class="cabecera">
+        <div class="contenedor">
+            <!-- Logo y nombre del taller (si falta el logo se ve un círculo ámbar). -->
+            <a class="logo" href="inicio.html"><img class="logo-img" src="imagen/logo.png" alt="" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="logo-marca" aria-hidden="true"></span>Servicios Galgo</a>
+            <!-- Menú de navegación (la página actual se marca en ámbar). -->
+            <!-- menu.js agrega aquí "Iniciar sesión", "Mis citas"/"Panel" o "Salir". -->
+            <nav class="menu" aria-label="Principal">
+                <a href="inicio.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="trabajos.html">Trabajos realizados</a>
+                <a href="cita.html">Solicitar Cita</a>
+                <a href="contacto.html">Contactos</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL: cambia en cada página. -->
+    <main>
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <h1>Crear cuenta de cliente</h1>
+                <p>Con tu cuenta puedes solicitar citas y consultar tus facturas.</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <!-- Dos columnas: imagen y formulario. -->
+                <div class="acceso">
+                    <div class="acceso-imagen">
+                        <img src="imagen/mantenimiento-preventivo.jpg" alt="Taller Servicios Galgo" onerror="this.remove()">
+                        <div class="acceso-texto"><strong>Servicios Galgo</strong><br>Revisión, reparación y mantenimiento para tu vehículo</div>
+                    </div>
+                    <!-- Formulario para crear la cuenta de cliente. La validación la hace acceso.js. -->
+                    <form id="form-registro" class="formulario formulario-corto" novalidate>
+                    <!-- Caja de errores, oculta hasta que acceso.js tenga mensajes que mostrar. -->
+                    <div id="mensaje" role="alert" hidden></div>
+                    <div class="campos">
+                        <div class="campo"><label for="nombre">Nombre</label><input id="nombre" maxlength="60" autocomplete="given-name" required></div>
+                        <div class="campo"><label for="apellido">Apellido</label><input id="apellido" maxlength="60" autocomplete="family-name" required></div>
+                        <div class="campo"><label for="correo">Correo</label><input id="correo" maxlength="150" type="email" autocomplete="email" required></div>
+                        <div class="campo"><label for="telefono">Teléfono</label><input id="telefono" maxlength="20" type="tel" autocomplete="tel" required>
+                            <p class="ayuda">Solo números, espacios y guiones.</p></div>
+                        <div class="campo"><label for="clave">Contraseña</label><input id="clave" type="password" maxlength="100" autocomplete="new-password" required>
+                            <p class="ayuda">Mínimo 8 caracteres.</p></div>
+                        <div class="campo"><label for="clave2">Repite la contraseña</label><input id="clave2" type="password" maxlength="100" autocomplete="new-password" required></div>
+                    </div>
+                    <p class="acciones"><button class="boton" type="submit">Crear cuenta</button></p>
+                    <p class="ayuda">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a>.</p>
+                </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA con el lema del taller. -->
+    <footer class="pie">
+        <div class="contenedor">
+            <p>Servicios Galgo: revisión, reparación y servicios de mantenimiento para tu vehículo</p>
+        </div>
+    </footer>
+    <!-- Lógica de la página (acceso.js). -->
+    <script type="module" src="js/acceso.js"></script>
+</body>
+
+</html>

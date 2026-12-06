@@ -1,0 +1,106 @@
+# Pruebas rápidas de la API (Visual Studio: abrir este archivo y pulsar "Enviar solicitud").
+# Primero ejecute "Iniciar sesión como administrador"; el token se reutiliza en las demás.
+
+@host = https://localhost:7002
+
+### Registrar un cliente
+POST {{host}}/api/auth/registro
+Content-Type: application/json
+
+{
+  "nombre": "Ana",
+  "apellido": "Pérez",
+  "correo": "ana@correo.com",
+  "telefono": "6000-1234",
+  "clave": "ClaveSegura1"
+}
+
+### Iniciar sesión como cliente
+# @name loginCliente
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{ "correo": "ana@correo.com", "clave": "ClaveSegura1" }
+
+### Iniciar sesión como administrador (usuario creado por la API al arrancar)
+# @name loginAdmin
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{ "correo": "admin@galgo.com", "clave": "Admin123" }
+
+@tokenCliente = {{loginCliente.response.body.$.token}}
+@tokenAdmin = {{loginAdmin.response.body.$.token}}
+
+### Horas libres de un día (cliente)
+GET {{host}}/api/citas/horas?fecha=2026-12-01
+Authorization: Bearer {{tokenCliente}}
+
+### Solicitar una cita (cliente). Cambie la fecha por un día futuro que no sea domingo.
+POST {{host}}/api/citas
+Authorization: Bearer {{tokenCliente}}
+Content-Type: application/json
+
+{
+  "marca": "Toyota",
+  "placa": "ab1234",
+  "color": "Rojo",
+  "tipo": "reparacion",
+  "servicios": ["Cambio de platos", "Alineación y balanceo"],
+  "fecha": "2026-12-01",
+  "hora": "09:00",
+  "descripcion": "Ruido al frenar"
+}
+
+### Mis citas (cliente)
+GET {{host}}/api/citas/mias
+Authorization: Bearer {{tokenCliente}}
+
+### Todas las citas (administrador), con filtro opcional por estado
+GET {{host}}/api/citas?estado=Pendiente
+Authorization: Bearer {{tokenAdmin}}
+
+### Aprobar la cita 1 (administrador)
+PUT {{host}}/api/citas/1/estado
+Authorization: Bearer {{tokenAdmin}}
+Content-Type: application/json
+
+{ "estado": "Confirmada", "nota": "" }
+
+### Crear la factura de la cita 1 (administrador)
+POST {{host}}/api/facturas
+Authorization: Bearer {{tokenAdmin}}
+Content-Type: application/json
+
+{
+  "citaId": 1,
+  "aplicaItbms": true,
+  "items": [
+    { "descripcion": "Cambio de platos", "cantidad": 1, "precio": 80 },
+    { "descripcion": "Alineación y balanceo", "cantidad": 1, "precio": 65.5 }
+  ]
+}
+
+### Ver una factura (administrador, o el cliente dueño)
+GET {{host}}/api/facturas/1
+Authorization: Bearer {{tokenCliente}}
+
+### El cliente pide la factura por correo
+POST {{host}}/api/facturas/1/solicitar-envio
+Authorization: Bearer {{tokenCliente}}
+
+### El administrador envía la factura por correo (requiere configurar Smtp)
+POST {{host}}/api/facturas/1/enviar
+Authorization: Bearer {{tokenAdmin}}
+
+### Clientes (administrador)
+GET {{host}}/api/clientes
+Authorization: Bearer {{tokenAdmin}}
+
+### Reporte diario CSV (administrador)
+GET {{host}}/api/reportes/diario?fecha=2026-12-01
+Authorization: Bearer {{tokenAdmin}}
+
+### Reporte mensual CSV (administrador)
+GET {{host}}/api/reportes/mensual?mes=2026-12
+Authorization: Bearer {{tokenAdmin}}

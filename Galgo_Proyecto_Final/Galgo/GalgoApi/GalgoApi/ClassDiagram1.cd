@@ -1,0 +1,371 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="GalgoApi.Controladores.ControladorAbonos" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAEAAAiAAAAAAAAAAAAAAAAAQAAAAAAAQAA=</HashCode>
+      <FileName>Controladores\ControladorAbonos.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Controladores.ControladorAutenticacion" Collapsed="true">
+    <Position X="2.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Controladores\ControladorAutenticacion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Controladores.ControladorCitas" Collapsed="true">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAEgAAiAAAAAAAAAAIQAgAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Controladores\ControladorCitas.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Controladores.ControladorClientes" Collapsed="true">
+    <Position X="0.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAUAAAiAAAAAAAAAAAAAAAAIAAAAAAAAAAA=</HashCode>
+      <FileName>Controladores\ControladorClientes.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Controladores.ControladorCorreo" Collapsed="true">
+    <Position X="2.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAIAAAAAAAIAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Controladores\ControladorCorreo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Controladores.ControladorFacturas" Collapsed="true">
+    <Position X="4" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAEgAACAAAAAAAEQAIAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Controladores\ControladorFacturas.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Controladores.ControladorPerfil" Collapsed="true">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAEAAEAAAAAAAAAAAIAAAAAIAAAAAAAAAAA=</HashCode>
+      <FileName>Controladores\ControladorPerfil.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Controladores.ControladorReportes" Collapsed="true">
+    <Position X="2.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ARAAAAAAAAEAAgAAAAAAACAAgEAAEAAAAAAAAAQAAAQ=</HashCode>
+      <FileName>Controladores\ControladorReportes.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Controladores.ControladorUsuarios" Collapsed="true">
+    <Position X="4" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAAUAAAAAAAAAAAEAAAAAAAAIAAAAAAAAAAA=</HashCode>
+      <FileName>Controladores\ControladorUsuarios.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Servicios.FacturaCorreoPlantilla" Collapsed="true">
+    <Position X="7" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAQAABAAAEBAgBgAAAAA=</HashCode>
+      <FileName>Servicios\FacturaCorreoPlantilla.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Servicios.ServicioAbonos" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="8.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAECAAAQBBAAAAhAAAAAAAAAAAAAAAAAAAAAQAA=</HashCode>
+      <FileName>Servicios\ServicioAbonos.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="GalgoApi.Servicios.ServicioAutenticacion" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="10.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAASAAAABBBAAAAAAAAAAAAQgEAgAAAgAAAACAAA=</HashCode>
+      <FileName>Servicios\ServicioAutenticacion.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="GalgoApi.Servicios.ServicioCitas" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="12.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAEAAEABAAQBBAAAAhAAAAAAIAAIAAAAAABAEAAAAE=</HashCode>
+      <FileName>Servicios\ServicioCitas.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="GalgoApi.Servicios.ServicioClientes" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="7" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAAABAAAASAIAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Servicios\ServicioClientes.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="GalgoApi.Servicios.ServicioCorreo" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="8.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAAAAAAAAAAAAAAAAAAAAgAQAAAAgAAAAAAAA=</HashCode>
+      <FileName>Servicios\ServicioCorreo.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="GalgoApi.Servicios.ServicioFacturas" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="10.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAEAAEAAAAABBAAAAhAgAAAIACAAQAgAAABAAAAAAA=</HashCode>
+      <FileName>Servicios\ServicioFacturas.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="GalgoApi.Servicios.ServicioPerfil" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="12.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABBAAAAAIAAAAAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Servicios\ServicioPerfil.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="GalgoApi.Servicios.ServicioReportes" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="7" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gACAAAAAAAAABAYAgIAAAAAQIAAAAAAAAAACAAAgAAA=</HashCode>
+      <FileName>Servicios\ServicioReportes.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="GalgoApi.Servicios.ServicioToken" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="8.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAgAAAAAAAA=</HashCode>
+      <FileName>Servicios\ServicioToken.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="GalgoApi.Servicios.ServicioUsuarios" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="10.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABBBAACAIABAAAAAAAAAgAAAAAAAKAAA=</HashCode>
+      <FileName>Servicios\ServicioUsuarios.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="GalgoApi.Servicios.ValidadorUsuarios" Collapsed="true">
+    <Position X="12.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAABAAAAAAIAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Servicios\ValidadorUsuarios.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.CambiarEstadoDto" Collapsed="true">
+    <Position X="0.5" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAg=</HashCode>
+      <FileName>DTOs\CambiarEstadoDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.CrearFacturaDto" Collapsed="true">
+    <Position X="2.25" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAEABCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\CrearFacturaDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.CrearUsuarioDto" Collapsed="true">
+    <Position X="4" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAgAAAAIAAAgAAAAAAAgAAEAA=</HashCode>
+      <FileName>DTOs\CrearUsuarioDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.GuardarClienteDto" Collapsed="true">
+    <Position X="5.75" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAgAAAAIAAAAAAAAAAAgAAAAA=</HashCode>
+      <FileName>DTOs\GuardarClienteDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.GuardarItemFacturaDto" Collapsed="true">
+    <Position X="0.5" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\GuardarItemFacturaDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.GuardarPerfilDto" Collapsed="true">
+    <Position X="2.25" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAgAAAAIAAAAAAAAAAAgAAAAA=</HashCode>
+      <FileName>DTOs\GuardarPerfilDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.GuardarUsuarioDto" Collapsed="true">
+    <Position X="4" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAgAAAAIAAAgAAAAAAAgAAEAA=</HashCode>
+      <FileName>DTOs\GuardarUsuarioDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.InicioSesionDto" Collapsed="true">
+    <Position X="5.75" Y="7.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAEAA=</HashCode>
+      <FileName>DTOs\InicioSesionDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.Patrones" Collapsed="true">
+    <Position X="0.5" Y="8.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAEAKAIAAAAAAAICAAAAAAAAAyAAAIAAABAA=</HashCode>
+      <FileName>DTOs\Patrones.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.PruebaCorreoDto" Collapsed="true">
+    <Position X="2.25" Y="8.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\PruebaCorreoDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.RegistroDto" Collapsed="true">
+    <Position X="4" Y="8.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAgAAAAIAAAAAAAAAAAgAAEAA=</HashCode>
+      <FileName>DTOs\RegistroDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.SolicitarAbonoDto" Collapsed="true">
+    <Position X="5.75" Y="8.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEQAAEAAAABAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DTOs\SolicitarAbonoDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.DTOs.SolicitarCitaDto" Collapsed="true">
+    <Position X="0.5" Y="9.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAJAAAAAAAAEAAAAAAAABAEAAAAAAAAAAgAAAAAQ=</HashCode>
+      <FileName>DTOs\SolicitarCitaDto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Modelos.Abono" Collapsed="true">
+    <Position X="8.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>RAEyAAEAAAAJAAIAAAAACAAIAAAAAAAAAAAgAAIAAAg=</HashCode>
+      <FileName>Modelos\Abono.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Modelos.Cita" Collapsed="true">
+    <Position X="10" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAUCAAQEAQAAwBEIACQAgBABEEwQAAwAAg0AFAAgFEw=</HashCode>
+      <FileName>Modelos\Cita.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Modelos.CitaServicio" Collapsed="true">
+    <Position X="11.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAIAAAAAJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Modelos\CitaServicio.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Modelos.Factura" Collapsed="true">
+    <Position X="8.25" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAEANCAEgAAAQABAAAIAAQAAAAAAAgAABAAA=</HashCode>
+      <FileName>Modelos\Factura.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Modelos.FacturaItem" Collapsed="true">
+    <Position X="10" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAGAAEAAAAAAAAAAAEAAAARAAAAAAAAAAgAAAAAAAA=</HashCode>
+      <FileName>Modelos\FacturaItem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Modelos.Usuario" Collapsed="true">
+    <Position X="11.75" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AKACACAAABAEBAAEACBAgAFAAoAADgQAABAgChEAAgA=</HashCode>
+      <FileName>Modelos\Usuario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GalgoApi.Modelos.Vehiculo" Collapsed="true">
+    <Position X="8.25" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACABAAAAAAAABAQDCAAAABAEAAAAAAAAAAgAAAAAA=</HashCode>
+      <FileName>Modelos\Vehiculo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="GalgoApi.Servicios.IServicioAbonos" Collapsed="true">
+    <Position X="7" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAECAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA=</HashCode>
+      <FileName>Servicios\IServicioAbonos.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="GalgoApi.Servicios.IServicioAutenticacion" Collapsed="true">
+    <Position X="8.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAAAAAAAAAAAAAAAAAAAAAEAgAAAAAAAAAAAA=</HashCode>
+      <FileName>Servicios\IServicioAutenticacion.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="GalgoApi.Servicios.IServicioCitas" Collapsed="true">
+    <Position X="10.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAEAAEABAAQAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Servicios\IServicioCitas.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="GalgoApi.Servicios.IServicioClientes" Collapsed="true">
+    <Position X="12.25" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAAAAAAAASAIAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Servicios\IServicioClientes.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="GalgoApi.Servicios.IServicioCorreo" Collapsed="true">
+    <Position X="7" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAA=</HashCode>
+      <FileName>Servicios\IServicioCorreo.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="GalgoApi.Servicios.IServicioFacturas" Collapsed="true">
+    <Position X="8.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAEAAEAAAAAAAAAAAAAAAAAAACAAQAgAAAAAAAAAAA=</HashCode>
+      <FileName>Servicios\IServicioFacturas.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="GalgoApi.Servicios.IServicioPerfil" Collapsed="true">
+    <Position X="10.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAIAAAAAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Servicios\IServicioPerfil.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="GalgoApi.Servicios.IServicioReportes" Collapsed="true">
+    <Position X="12.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAAAAAAAAAAAgAAAAAAAIAAAAAAAAAAAAAAgAAA=</HashCode>
+      <FileName>Servicios\IServicioReportes.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="GalgoApi.Servicios.IServicioToken" Collapsed="true">
+    <Position X="7" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Servicios\IServicioToken.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="GalgoApi.Servicios.IServicioUsuarios" Collapsed="true">
+    <Position X="8.75" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAACAIAAAAAAAAAAAgAAAAAAAIAAA=</HashCode>
+      <FileName>Servicios\IServicioUsuarios.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

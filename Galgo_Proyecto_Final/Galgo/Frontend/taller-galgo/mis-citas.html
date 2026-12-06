@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis citas | Servicios Galgo</title>
+    <link rel="icon" href="imagen/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!-- ENCABEZADO: logo, nombre y menú. -->
+    <header class="cabecera">
+        <div class="contenedor">
+            <!-- Logo y nombre del taller (si falta el logo se ve un círculo ámbar). -->
+            <a class="logo" href="inicio.html"><img class="logo-img" src="imagen/logo.png" alt="" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="logo-marca" aria-hidden="true"></span>Servicios Galgo</a>
+            <!-- Menú de navegación (la página actual se marca en ámbar). -->
+            <!-- menu.js agrega aquí "Iniciar sesión", "Mis citas"/"Panel" o "Salir". -->
+            <nav class="menu" aria-label="Principal">
+                <a href="inicio.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="trabajos.html">Trabajos realizados</a>
+                <a href="cita.html">Solicitar Cita</a>
+                <a href="contacto.html">Contactos</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL: cambia en cada página. -->
+    <main>
+        <section class="cabecera-pagina">
+            <div class="contenedor">
+                <h1>Mis citas</h1>
+                <p>Consulta el estado de tus citas y tus facturas.</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <p class="acciones" style="margin-top:0"><a class="boton" href="cita.html">Solicitar nueva cita</a></p>
+                <!-- Errores y avisos (por ejemplo, cuando el cliente pide su factura por correo). -->
+                <div id="mensaje" role="alert" hidden></div>
+                <div class="tabla-envoltura">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Vehículo</th>
+                                <th>Fecha y hora</th>
+                                <th>Estado</th>
+                                <th>Factura</th>
+                            </tr>
+                        </thead>
+                        <!-- Las filas las genera misCitas.js con las citas del cliente. -->
+                        <tbody id="tabla-mis-citas"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA con el lema del taller. -->
+    <footer class="pie">
+        <div class="contenedor">
+            <p>Servicios Galgo: revisión, reparación y servicios de mantenimiento para tu vehículo</p>
+        </div>
+    </footer>
+    <!-- Lógica de la página (misCitas.js). -->
+    <script type="module" src="js/misCitas.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Inicio | Servicios Galgo</title>
+    <link rel="icon" href="imagen/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!-- ENCABEZADO: logo, nombre y menú. -->
+    <header class="cabecera">
+        <div class="contenedor">
+            <!-- Logo y nombre del taller. -->
+            <a class="logo" href="inicio.html"><img class="logo-img" src="imagen/logo.png" alt="" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="logo-marca" aria-hidden="true"></span>Servicios Galgo</a>
+            <!-- menu.js agrega aquí "Iniciar sesión", "Mis citas"/"Panel" o "Salir". -->
+            <nav class="menu" aria-label="Principal">
+                <a href="inicio.html" aria-current="page">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="trabajos.html">Trabajos realizados</a>
+                <a href="cita.html">Solicitar Cita</a>
+                <a href="contacto.html">Contactos</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenido principal. -->
+    <main>
+        <!-- PORTADA: titular, texto de bienvenida y botones principales. -->
+        <section class="hero">
+            <div class="contenedor hero-grid">
+                <div>
+                    <h1>Tu vehículo, revisado y reparado con diagnóstico claro</h1>
+                    <p class="hero-texto">Solicita tu cita en línea para revisión, reparación o servicios adicionales.
+                        Elige el día y la hora y te confirmamos la disponibilidad.</p>
+                    <p class="acciones">
+                        <a class="boton" href="cita.html">Solicitar cita</a>
+                        <a class="boton boton-claro" href="servicios.html">Ver Servicios</a>
+                    </p>
+                </div>
+
+                <!-- Tarjeta que muestra cómo queda el registro de una cita y los pasos para pedirla. -->
+                <aside class="orden" aria-label="Ejemplo de cómo queda una cita">
+                    <h2>Vista general del registro de cita</h2>
+                    <dl>
+                        <dt>Servicio</dt>
+                        <dd>Diagnóstico computarizado</dd>
+                        <dt>Fecha</dt>
+                        <dd>su selección</dd>
+                        <dt>Estado</dt>
+                        <dd>Pendiente de confirmación</dd>
+                    </dl>
+
+                    <ol>
+                        <li>Elige el tipo de cita y servicio.</li>
+                        <li>Escoge la fecha y la hora disponible.</li>
+                        <li>Recibe la llamada o correo del encargado para la confirmación</li>
+                    </ol>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Sección "¿Qué necesita tu vehículo?" -->
+        <section class="seccion">
+            <div class="contenedor">
+                <h2>¿Qué necesita tu vehículo?</h2>
+                <p>Elige el tipo de cita y te mostramos los servicios disponibles.</p>
+                <div class="rejilla tres">
+                    <article class="tarjeta">
+                        <h3>Revisión</h3>
+                        <p>Diagnóstico computarizado, inspección de la computadora (ECU) y revisión del motor de
+                            arranque, la bomba de combustible y la inyección.</p>
+                        <a class="boton boton-oscuro" href="cita.html?tipo=revision">Pedir cita de revisión</a>
+                    </article>
+                    <article class="tarjeta">
+                        <h3>Reparación</h3>
+                        <p>Motor, transmisión, correa de tiempo, frenos, balineras, plato, sensores y sistema eléctrico.
+                        </p>
+                        <a class="boton boton-oscuro" href="cita.html?tipo=reparacion">Pedir cita de reparación</a>
+                    </article>
+                    <article class="tarjeta">
+                        <h3>Servicios adicionales</h3>
+                        <p>Mantenimiento preventivo, cambios de aceite y filtros, alineación y balanceo, limpieza de
+                            inyectores.</p>
+                        <a class="boton boton-oscuro" href="cita.html?tipo=adicionales">Pedir cita de servicios</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección "Trabajos recientes" -->
+        <section class="seccion seccion-clara">
+            <div class="contenedor">
+                <h2>Trabajos recientes</h2>
+                <p>Algunos de los trabajos que hemos hecho en el taller.</p>
+                <div class="rejilla tres">
+                    <!-- Foto del trabajo (si no carga, se ve el texto de respaldo). -->
+                    <article class="tarjeta tarjeta-trabajo">
+                        <div class="foto"><img src="imagen/reparacion-motor.jpg" alt="Motor de un vehículo reparado en el taller" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: reparación completa del motor</span></div>
+                        <div class="cuerpo"><h3>Reparación completa del motor</h3>
+                            <p>Reparación completa del motor del vehículo.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta tarjeta-trabajo">
+                        <div class="foto"><img src="imagen/reparacion-frenos.jpg" alt="Camioneta azul con la rueda desmontada para reparar los frenos" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: reparación de frenos y ABS</span></div>
+                        <div class="cuerpo"><h3>Reparación de frenos y sistema ABS</h3>
+                            <p>Inspección y reparación de los frenos y del sistema ABS.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta tarjeta-trabajo">
+                        <div class="foto"><img src="imagen/diagnostico-computarizado.jpg" alt="Escáner de diagnóstico conectado a un vehículo Honda" loading="lazy" onload="this.nextElementSibling.hidden=true" onerror="this.remove()"><span class="foto-texto">Foto: diagnóstico computarizado</span></div>
+                        <div class="cuerpo"><h3>Diagnóstico computarizado</h3>
+                            <p>Diagnóstico con escáner y reparación de fallos en el sistema del vehículo.</p>
+                        </div>
+                    </article>
+                </div>
+                <p class="acciones"><a class="boton boton-oscuro" href="trabajos.html">Ver todos los trabajos</a></p>
+            </div>
+        </section>
+    </main>
+
+        <!-- PIE DE PÁGINA con el lema del taller. -->
+        <footer class="pie">
+            <div class="contenedor">
+                <p>Servicios Galgo: revisión, reparación y servicios de mantenimiento para tu vehículo</p>
+            </div>
+        </footer>
+    <!-- Lógica de la página (paginaEstatica.js). -->
+    <script type="module" src="js/paginaEstatica.js"></script>
+</body>
+</html>
